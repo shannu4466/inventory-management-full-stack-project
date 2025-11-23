@@ -1,0 +1,307 @@
+:root {
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+    --secondary-color: #6b7280;
+    --background-color: #f9fafb;
+    --surface-color: #ffffff;
+    --border-color: #e5e7eb;
+    --text-color-dark: #1f2937;
+    --text-color-medium: #4b5563;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color-dark);
+    margin: 0;
+    padding: 0;
+}
+
+.ProductPage {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.project-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 40px;
+    margin: 30px auto;
+    width: fit-content;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: -20px;
+}
+
+.project-name:hover {
+    transform: translateY(-3px);
+}
+
+.project-name h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: #333;
+}
+
+.project-name p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.product-controls-left,
+.product-controls-right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.search-input,
+.category-select {
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--text-color-medium);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background-color: var(--surface-color);
+    min-width: 180px;
+}
+
+.search-input:focus,
+.category-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    font-size: 14px;
+}
+
+.btn-add {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.1);
+}
+
+.btn-add:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn {
+    background-color: var(--surface-color);
+    color: var(--text-color-dark);
+    border: 1px solid var(--border-color);
+}
+
+.btn:hover {
+    background-color: var(--background-color);
+}
+
+.btn-secondary {
+    background-color: #f3f4f6;
+    color: var(--text-color-dark);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+    background-color: #e5e7eb;
+}
+
+.product-page>p {
+    padding: 12px;
+    background-color: #fffbe6;
+    border: 1px solid #f9e29a;
+    color: #92400e;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.product-content {
+    display: flex;
+    gap: 20px;
+}
+
+.product-content>div:first-child {
+    flex-grow: 1;
+}
+
+.product-content>div:last-child {
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.table-container {
+    background: var(--surface-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05), 0 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+.product-table thead {
+    background: #f4f6f8;
+}
+
+.product-table th {
+    text-align: left;
+    padding: 12px 16px;
+    font-weight: 600;
+    color: var(--text-color-medium);
+    border-bottom: 1px solid var(--border-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 12px;
+}
+
+.product-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color-dark);
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+
+.product-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.product-table tbody tr:hover {
+    background: #f7f9fc;
+}
+
+.product-table tbody tr.selected {
+    background: #eff6ff;
+    border-left: 4px solid var(--primary-color);
+}
+
+.product-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    object-fit: cover;
+    background: #eef2f7;
+    border: 1px solid var(--border-color);
+}
+
+.table-input,
+.table-select {
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.table-input:focus,
+.table-select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.badge {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 9999px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badge-green {
+    background: #d1fae5;
+    color: var(--success-color);
+}
+
+.badge-red {
+    background: #fee2e2;
+    color: var(--danger-color);
+}
+
+.action-btn {
+    padding: 8px 12px;
+    margin-right: 8px;
+    font-size: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: opacity 0.2s, background-color 0.2s;
+}
+
+.action-btn:last-child {
+    margin-right: 0;
+}
+
+.edit-btn {
+    background: var(--primary-color);
+    color: white;
+}
+
+.edit-btn:hover {
+    background: var(--primary-hover);
+}
+
+.delete-btn {
+    background: var(--danger-color);
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.save-btn {
+    background: var(--success-color);
+    color: white;
+}
+
+.save-btn:hover {
+    background: #059669;
+}
+
+.cancel-btn {
+    background: var(--border-color);
+    color: var(--text-color-dark);
+}
+
+.cancel-btn:hover {
+    background: #d1d5db;
+}
+
+.InventoryHistorySidebar {
+    background: var(--surface-color);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05), 0 3px 6px rgba(0, 0, 0, 0.02);
+    height: 100%;
+}

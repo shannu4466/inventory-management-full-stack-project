@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+.app-container {
+  padding: 22px 32px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.app-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Page content grid */
+.product-content {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+/* Cards spacing consistency */
+.product-content>div {
+  min-height: 100%;
+}
+
+/* Message banner */
+.message-banner {
+  background: #e9f3ff;
+  padding: 10px 12px;
+  border-left: 4px solid #4a90e2;
+  border-radius: 6px;
+  color: #2f4f72;
+  font-size: 14px;
+  margin-top: 10px;
+}
